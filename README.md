@@ -1,10 +1,17 @@
-# 👩‍💻 Proyecto Final Módulo 2. Replica de la Página de Starbucks
+# ☕ Starbucks Clone
 
-Este proyecto consiste en una réplica de la página principal de Starbucks utilizando **HTML y CSS**. El objetivo principal es demostrar y aplicar los conocimientos adquiridos durante el módulo, incluyendo temas como la estructura de HTML, diseño responsivo con CSS, uso de Flexbox y posicionamiento.
+Réplica responsiva de la página de Starbucks España, hecha solo con **HTML5 y CSS3**. Proyecto final del Módulo 2 de mi formación en DEV.F Master Frontend Assisted with AI.
 
-Link para ver la página: https://yo-0ss.github.io/PROYECTO-FINAL_M2/
+🔗 **Demo:** [yo-0ss.github.io/starbucks-clone](https://yo-0ss.github.io/starbucks-clone/)
+🎯 **Página de referencia:** [starbucks.es](https://www.starbucks.es/)
 
-Link de referencia: https://www.starbucks.es/ 
+## ✨ Qué demuestra
+
+- **HTML semántico:** uso de `header`, `nav`, `main`, `section`, `article` y `footer`.
+- **Diseño responsivo mobile-first:** se adapta a celular, tablet (768 px) y escritorio (1024 px) con media queries.
+- **Flexbox** para organizar la navegación, las tarjetas de productos y las secciones.
+- **CSS organizado:** variables de color en `:root`, una hoja de estilos general y una por página.
+- **Detalles de interfaz:** efectos `hover` con transiciones y un panel lateral fijo (`sticky`) en escritorio.
 
 ## 📄 Estructura del Proyecto
 
@@ -32,8 +39,16 @@ El proyecto incluye un menú de navegación funcional en todas las páginas, que
 
 ## 💻 Instalación para ver el proyecto en tu máquina local:
 
-1. Clona este repositorio en tu máquina local:
+1. Clona el repositorio:
+
    ```bash
-   git clone https://github.com/yo-0ss/PROYECTO-FINAL_M2.git
-2. Desde tu explorador de archivos, haz doble clic en `index.html`.
-O utiliza una extensión de servidor local en tu editor de texto como Live Server si usas Visual Studio Code.
+   git clone https://github.com/yo-0ss/starbucks-clone.git
+   ```
+
+2. Abre `index.html` en tu navegador, o usa la extensión **Live Server** en VS Code.
+
+No necesita instalar dependencias.
+
+## ⚠️ Aviso
+
+Proyecto con fines exclusivamente educativos. No está afiliado a Starbucks. Las marcas, logos e imágenes pertenecen a sus respectivos dueños.
